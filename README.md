@@ -13,6 +13,7 @@ _[Gitbook](https://andromedarabbit.gitbooks.io/awesome-startup-tools/content/)__
 * [Microsoft BizSpark Program](https://www.microsoft.com/bizspark) provides Azure, Windows, Windows Server, SQL Server, and Office 365 free for 3 years. 
 * Office 365
 * Google Business Apps
+* [IdeaHunter](https://ideahunter.today) helps founders find demand-backed app and micro-SaaS ideas before building.
 
 ## Cloud computing
 
