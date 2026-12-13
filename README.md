@@ -98,6 +98,7 @@ _[Gitbook](https://andromedarabbit.gitbooks.io/awesome-startup-tools/content/)__
 
 * Appboy
 * [review boost](http://www.reviewboost.com/)
+* [FairValid](https://fairvalid.com/) - Verify supplied email lists and find verified work contacts; account and shared-credit limits apply.
 
 ## Billing
 
