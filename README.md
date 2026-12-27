@@ -98,6 +98,7 @@ _[Gitbook](https://andromedarabbit.gitbooks.io/awesome-startup-tools/content/)__
 
 * Appboy
 * [review boost](http://www.reviewboost.com/)
+* [Sofia](https://www.sofia-post.com/en) - Turn a photo into a social post and schedule it from WhatsApp.
 
 ## Billing
 
