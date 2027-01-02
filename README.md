@@ -102,6 +102,7 @@ _[Gitbook](https://andromedarabbit.gitbooks.io/awesome-startup-tools/content/)__
 ## Billing
 
 * [Sift Science](https://siftscience.com/)
+* [obop](https://github.com/SpaceCorps/obop) - Self-hosted billing software that creates draft invoices from confirmed sales orders.
 
 ## UX & Design
 
